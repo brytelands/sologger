@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@solana/addresses": "^8.7.0",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "primevue": "^4.5.4",
     "slickgrid": "^5.20.2",
     "tailwindcss-primeui": "^0.6.1",
